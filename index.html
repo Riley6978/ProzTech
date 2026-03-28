@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProzTech</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  font-family:Poppins, sans-serif;
+  background: linear-gradient(135deg,#0f172a,#020617);
+  color:white;
+}
+header {
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {
+  font-size:24px;
+  font-weight:600;
+  color:#38bdf8;
+}
+.hero {
+  text-align:center;
+  padding:80px 20px;
+}
+.hero h1 {
+  font-size:40px;
+}
+.hero p {
+  color:#94a3b8;
+}
+.btn {
+  padding:12px 25px;
+  background:#38bdf8;
+  color:black;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:20px;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:40px;
+}
+.card {
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  transition:0.3s;
+}
+.card:hover {
+  transform:scale(1.05);
+}
+footer {
+  text-align:center;
+  padding:20px;
+  color:#64748b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ProzTech</div>
+<div>Home | Shop | Contact</div>
+</header>
+
+<section class="hero">
+<h1>Welcome to ProzTech</h1>
+<p>Best Streaming Accounts at Cheap Prices</p>
+<button class="btn" onclick="location.href='dashboard.html'">Get Started</button>
+</section>
+
+<section class="cards">
+<div class="card">DSTV<br>R50 / R100</div>
+<div class="card">Showmax<br>R35</div>
+<div class="card">Netflix<br>R150</div>
+<div class="card">Prime Video<br>Available</div>
+<div class="card">ChatGPT Plus<br>Available</div>
+</section>
+
+<footer>
+© 2026 ProzTech. All rights reserved.
+</footer>
+
+</body>
+</html>
